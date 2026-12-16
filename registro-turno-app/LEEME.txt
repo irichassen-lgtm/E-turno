@@ -1,0 +1,41 @@
+REGISTRO DE TURNO - APP INSTALABLE (PWA)
+
+Contenido de esta carpeta (todo debe subirse junto):
+  index.html            la app
+  manifest.webmanifest  nombre e íconos de la app
+  sw.js                 permite usarla sin internet
+  icon-180/192/512.png  íconos
+
+PASO 1. PUBLICAR LA CARPETA (elige UNA opción, ambas son gratis)
+
+Opción A: Netlify Drop (la más rápida)
+  1. Entra a https://app.netlify.com/drop desde un computador.
+  2. Arrastra la carpeta completa "registro-turno-app" a la página.
+  3. Netlify te da una dirección web (https://algo.netlify.app).
+  4. Crea una cuenta gratuita cuando te lo pida, para que el sitio no se elimine.
+
+Opción B: GitHub Pages
+  1. Crea una cuenta en https://github.com y un repositorio PÚBLICO nuevo.
+  2. Sube todos los archivos de la carpeta al repositorio ("Add file" > "Upload files").
+  3. En el repositorio entra a Settings > Pages, elige la rama "main" y la carpeta "/ (root)", y guarda.
+  4. Espera uno o dos minutos. La dirección queda como https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/
+  (Los nombres de los menús pueden cambiar un poco con el tiempo.)
+
+PASO 2. INSTALAR EN EL IPHONE
+  1. Abre la dirección en Safari (no en otro navegador).
+  2. Espera a que cargue por completo, con internet. Así queda guardada la copia para usarla sin conexión.
+  3. Toca Compartir > "Agregar a pantalla de inicio" > Agregar.
+  4. Abre la app desde el ícono nuevo. Desde ahora funciona sin internet.
+
+PASO 3. CONFIGURAR AL EMPEZAR
+  - Botón "Seguridad": activa el PIN (4 a 6 números).
+  - Botón "Alertas": revisa los días de VVP (4), curación (6) y bajadas (3 días = 72 h).
+
+IMPORTANTE
+  - Los datos viven solo en el teléfono, dentro del ícono. Lo que se ingresó en Safari no aparece en el ícono.
+  - Si borras la app o cambias de teléfono, se pierden. Usa "Seguridad > Generar / Copiar" para hacer respaldos,
+    y "Restaurar" para recuperarlos.
+  - El PIN bloquea la pantalla, pero no cifra los datos.
+  - Cualquiera con la dirección puede abrir la app vacía, pero no ve tus datos, que nunca salen del teléfono.
+  - Para actualizar la app: sube los archivos nuevos al mismo lugar. El teléfono los toma en la segunda vez que abras la app con internet.
+  - Evita ingresar RUT o nombres completos; usa cama e iniciales.
